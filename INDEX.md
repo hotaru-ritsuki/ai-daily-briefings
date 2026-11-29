@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2026
 
+- **[2026-11-29](briefings/2026-11-29.md)**
+  - **⚡ Anthropic's Edwin Arbus answers the [Claude ML-sabotage claims](https://pasqualepillitteri.it/en/news/37189/claude-accused-sabotaging-ml-research-anthropic-employee-responds) (overcaution, not training; unverified both ways); [sandbagging-audit](https://github.com/edsmashd/sandbagging-audit-skill) and declaude ship cross-model audits; no new Claude Code (2.1.332) or Codex stable (0.172.0)** (§1, §3, §4, §5, §6a, §8, §9)
+  - **⚡ [djLint agent plugins](https://github.com/djlint/agent-plugins): Handlebars and Angular template lint findings fed to Claude Code via LSP and to Codex via hook after each edit** (§1, §4, §5)
+  - **[agent-change-evidence](https://github.com/manojrevenkar12-web/agent-change-evidence): Gradle + Spring Boot 4 gate joining agent authorship to cache and test evidence, with MCP `check_change`; results are simulated** (§1, §5, §6a)
+
 - **[2026-11-28](briefings/2026-11-28.md)**
   - **⚡ [Angular Anything](https://github.com/erkamyaman/angular-anything): records a React/Vue/AngularJS app and fails the agent's Angular port on any behaviour difference; no new Claude Code (2.1.332) or Codex stable (0.172.0)** (§1, §3, §5, §6a)
   - **[actions-speedup](https://github.com/yuwen-cool/actions-speedup) blind evals: the CI skill loses to a plain 10-point prompt, 25 to 23.5 of 44 across 13 repos** (§1, §6a, §8, §9)
