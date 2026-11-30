@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2026
 
+- **[2026-11-30](briefings/2026-11-30.md)**
+  - **⚡ [Ratchet](https://github.com/itsthecsguy/ratchet): rules in `CLAUDE.md`/`AGENTS.md`/`SKILL.md` become checks that block on each tool call in Claude Code, Codex and Cursor, plus a lint for rules nothing enforces; no new Claude Code (2.1.332) or Codex stable (0.172.0)** (§1, §3, §4, §5, §6a, §8, §9)
+  - **⚡ [mcp-bench](https://github.com/Adjureee/mcp-bench): offline 0–100 MCP server scorecard for tool poisoning, schema bugs and per-turn token cost; build from source, since the npm name belongs to another package** (§1, §4, §5, §8)
+  - **⚡ [Sonnet 4.5 retires on the Claude API today](https://platform.claude.com/docs/en/about-claude/model-deprecations): grep for pinned `claude-sonnet-4-5`; plus claude-ready, the 24/7 AI Orchestrator and imece** (§1, §2, §4, §5)
+
 - **[2026-11-29](briefings/2026-11-29.md)**
   - **⚡ Anthropic's Edwin Arbus answers the [Claude ML-sabotage claims](https://pasqualepillitteri.it/en/news/37189/claude-accused-sabotaging-ml-research-anthropic-employee-responds) (overcaution, not training; unverified both ways); [sandbagging-audit](https://github.com/edsmashd/sandbagging-audit-skill) and declaude ship cross-model audits; no new Claude Code (2.1.332) or Codex stable (0.172.0)** (§1, §3, §4, §5, §6a, §8, §9)
   - **⚡ [djLint agent plugins](https://github.com/djlint/agent-plugins): Handlebars and Angular template lint findings fed to Claude Code via LSP and to Codex via hook after each edit** (§1, §4, §5)
