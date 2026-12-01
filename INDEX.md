@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2026
 
+- **[2026-12-01](briefings/2026-12-01.md)**
+  - **⚡ [Claude Code 2.1.333](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md): local `/code-review` follows root `REVIEW.md`; `--allowedTools`/`--tools` multi-value lists now refuse to launch; SDK ends background work when the host is gone; HTTP MCP hang fixes; no new Codex stable (0.172.0)** (§1, §3, §6a, §8)
+  - **⚡ [ROVLIQ](https://github.com/quptey/rovliq): deterministic PR check that reports what a `.claude/`, `.mcp.json`, `AGENTS.md` or Codex config diff lets agents do** (§1, §4, §5, §8, §9)
+  - **[ng-origin](https://github.com/alexander-spies/ng-origin): Alt+Click in a dev Angular app copies route, component and source file for the agent; plus the DevFest Tokyo Angular harness and und-agentic-browser** (§1, §4, §5)
+
 - **[2026-11-30](briefings/2026-11-30.md)**
   - **⚡ [Ratchet](https://github.com/itsthecsguy/ratchet): rules in `CLAUDE.md`/`AGENTS.md`/`SKILL.md` become checks that block on each tool call in Claude Code, Codex and Cursor, plus a lint for rules nothing enforces; no new Claude Code (2.1.332) or Codex stable (0.172.0)** (§1, §3, §4, §5, §6a, §8, §9)
   - **⚡ [mcp-bench](https://github.com/Adjureee/mcp-bench): offline 0–100 MCP server scorecard for tool poisoning, schema bugs and per-turn token cost; build from source, since the npm name belongs to another package** (§1, §4, §5, §8)
