@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2026
 
+- **[2026-12-02](briefings/2026-12-02.md)**
+  - **⚡ [Claude Code 2.1.334](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md): folder-level `REVIEW.md` for `/code-review`, auto-compact near 400K on 1M models; [Codex 0.173.0](https://github.com/openai/codex/releases) stable with blocking pre-tool hooks and shared MCP connections** (§1, §3, §8)
+  - **⚡ [Requesty cache study](https://www.requesty.ai/blog/claude-5-minute-prompt-cache): rebuilds after 5-min breaks cost 23% of Claude bills; audit with `/usage` and set `promptCacheTtl` on purpose** (§1, §6a, §8, §9)
+  - **⚡ [Cursor is now Grok Build](https://thenextweb.com/news/grok-build-cursor-rename-spacexsi-agents-window): `@Cursor` mentions become `@Build` on Dec 7; plus Amazon Ergo open weights, openai/mcpfs and MCP SkillGuard** (§1, §2, §4, §5)
+
 - **[2026-12-01](briefings/2026-12-01.md)**
   - **⚡ [Claude Code 2.1.333](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md): local `/code-review` follows root `REVIEW.md`; `--allowedTools`/`--tools` multi-value lists now refuse to launch; SDK ends background work when the host is gone; HTTP MCP hang fixes; no new Codex stable (0.172.0)** (§1, §3, §6a, §8)
   - **⚡ [ROVLIQ](https://github.com/quptey/rovliq): deterministic PR check that reports what a `.claude/`, `.mcp.json`, `AGENTS.md` or Codex config diff lets agents do** (§1, §4, §5, §8, §9)
