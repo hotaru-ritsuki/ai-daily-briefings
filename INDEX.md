@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2026
 
+- **[2026-12-03](briefings/2026-12-03.md)**
+  - **⚡ [Claude Security plugin as a GitHub Action](https://code.claude.com/docs/en/claude-security): multi-agent PR vulnerability scan that can block merges (beta, needs an API key in CI); try it on a branch first** (§1, §4, §5, §8)
+  - **⚡ [Claude Code 2.1.335](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md): `claude mcp add --web`, `Interrupt` hook, `/claude-api harness-audit`, repo `.claude/skills` plugins in cloud sessions; no new Codex stable (0.173.0)** (§1, §3)
+  - **Anthropic [delays next pretraining run](https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/) to January; Claude-found lattice attack leads to an [8-vendor post-quantum statement](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography); plus heavy-gate, GoodCode and Truss** (§1, §2, §4, §5, §7, §9)
+
 - **[2026-12-02](briefings/2026-12-02.md)**
   - **⚡ [Claude Code 2.1.334](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md): folder-level `REVIEW.md` for `/code-review`, auto-compact near 400K on 1M models; [Codex 0.173.0](https://github.com/openai/codex/releases) stable with blocking pre-tool hooks and shared MCP connections** (§1, §3, §8)
   - **⚡ [Requesty cache study](https://www.requesty.ai/blog/claude-5-minute-prompt-cache): rebuilds after 5-min breaks cost 23% of Claude bills; audit with `/usage` and set `promptCacheTtl` on purpose** (§1, §6a, §8, §9)
