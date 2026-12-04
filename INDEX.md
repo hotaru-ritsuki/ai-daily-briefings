@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2026
 
+- **[2026-12-04](briefings/2026-12-04.md)**
+  - **⚡ [Claude Code 2.1.336](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md): HTTP MCP 25-second tool delay and 30-second subagent stall fixed, status-line `used_percentage` now matches the auto-compact window; [Codex 0.174.0](https://github.com/openai/codex/releases): `codex exec` respects the approval policy, cloud chat from the CLI** (§1, §3)
+  - **⚡ [Claude Code Projects beta on Team/Enterprise](https://claude.com/resources/articles/projects-redesigned): Team orgs auto-enabled Dec 9 per Every; plus Qwen4-35B-A3B open weights and MiniMax-M4** (§1, §2, §6a)
+  - **[Ramp's Review Buddy + Stamp Buddy](https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai) split PR review from human routing; plus Vigil, NERFAudit and ehnruiz/claude-skills** (§1, §4, §5, §6a, §8)
+
 - **[2026-12-03](briefings/2026-12-03.md)**
   - **⚡ [Claude Security plugin as a GitHub Action](https://code.claude.com/docs/en/claude-security): multi-agent PR vulnerability scan that can block merges (beta, needs an API key in CI); try it on a branch first** (§1, §4, §5, §8)
   - **⚡ [Claude Code 2.1.335](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md): `claude mcp add --web`, `Interrupt` hook, `/claude-api harness-audit`, repo `.claude/skills` plugins in cloud sessions; no new Codex stable (0.173.0)** (§1, §3)
