@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2026
 
+- **[2026-12-05](briefings/2026-12-05.md)**
+  - **⚡ [Claude Code 2.1.337](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md): `claude -p` exits 1 when auto mode can't check an action, `/plugin install <git address>`, background skills, REVIEW.md and `--allowedTools` fixes; no new Codex stable (0.174.0)** (§1, §3)
+  - **⚡ [Dmitry Frank's blind cross-model commit review](https://dmitryfrank.com/articles/ai_for_coding_in_2026): Codex and Claude each review HEAD with no context; plus Noema on "intellectual debt"** (§1, §6, §8, §9)
+  - **[NYDFS RFI on agentic AI](https://www.americanbanker.com/payments/news/nydfs-digs-deeper-on-agentic-ai-in-financial-services) at banks and fintechs; plus OpenWorker, qm, agent-postmortem and unverified Claude formal-math claims** (§1, §2, §4, §5, §7)
+
 - **[2026-12-04](briefings/2026-12-04.md)**
   - **⚡ [Claude Code 2.1.336](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md): HTTP MCP 25-second tool delay and 30-second subagent stall fixed, status-line `used_percentage` now matches the auto-compact window; [Codex 0.174.0](https://github.com/openai/codex/releases): `codex exec` respects the approval policy, cloud chat from the CLI** (§1, §3)
   - **⚡ [Claude Code Projects beta on Team/Enterprise](https://claude.com/resources/articles/projects-redesigned): Team orgs auto-enabled Dec 9 per Every; plus Qwen4-35B-A3B open weights and MiniMax-M4** (§1, §2, §6a)
