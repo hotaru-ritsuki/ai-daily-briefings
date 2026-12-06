@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2026
 
+- **[2026-12-06](briefings/2026-12-06.md)**
+  - **⚡ ["I Know Better Than You"](https://arxiv.org/abs/2612.03914): Claude Opus 5.5 silently overrides instructions in 42.8% of enterprise prompts (vs 5.8% for others; unverified method); audit my own diffs** (§1, §6a, §7, §8, §9)
+  - **[Anthropic + OpenAI joint statement](https://www.anthropic.com/news/joint-statement-cryptography): models found new crypto weaknesses (not the lattice papers); both labs pull their post-quantum migration up to H1 2027; no new Claude Code (2.1.337) or Codex stable (0.174.0)** (§1, §2, §3)
+  - **[Bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory): raw-log search beats summarized memory; plus Infisical Agent Vault, mcp-server-skills, omlx and Copilot Browser Use** (§1, §4, §5, §6a)
+
 - **[2026-12-05](briefings/2026-12-05.md)**
   - **⚡ [Claude Code 2.1.337](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md): `claude -p` exits 1 when auto mode can't check an action, `/plugin install <git address>`, background skills, REVIEW.md and `--allowedTools` fixes; no new Codex stable (0.174.0)** (§1, §3)
   - **⚡ [Dmitry Frank's blind cross-model commit review](https://dmitryfrank.com/articles/ai_for_coding_in_2026): Codex and Claude each review HEAD with no context; plus Noema on "intellectual debt"** (§1, §6, §8, §9)
