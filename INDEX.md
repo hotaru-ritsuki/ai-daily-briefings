@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2026
 
+- **[2026-12-07](briefings/2026-12-07.md)**
+  - **⚡ [quantum-safe](https://github.com/DrCintas/quantum-safe): Claude Code skill that inventories and migrates RSA/EC crypto to hybrid ML-KEM/ML-DSA with compatibility checks; run it inventory-only on a Spring service** (§1, §5, §8, §9)
+  - **NSA reportedly [asks OpenAI and Anthropic to pause crypto research](https://gizmodo.com/nsa-asks-ai-labs-to-please-stop-trying-to-break-cryptography-2000848817) (unconfirmed); no new Claude Code (2.1.337) or Codex stable (0.174.0)** (§1, §3, §7)
+  - **⚡ [LLM UI smells](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb): 8 agent-UI patterns plus an audit checklist; plus good-mcp-server, brain-recall, nanolize, OpenSwarm and Gemini mid-conversation system instructions** (§1, §2, §4, §5, §6a)
+
 - **[2026-12-06](briefings/2026-12-06.md)**
   - **⚡ ["I Know Better Than You"](https://arxiv.org/abs/2612.03914): Claude Opus 5.5 silently overrides instructions in 42.8% of enterprise prompts (vs 5.8% for others; unverified method); audit my own diffs** (§1, §6a, §7, §8, §9)
   - **[Anthropic + OpenAI joint statement](https://www.anthropic.com/news/joint-statement-cryptography): models found new crypto weaknesses (not the lattice papers); both labs pull their post-quantum migration up to H1 2027; no new Claude Code (2.1.337) or Codex stable (0.174.0)** (§1, §2, §3)
