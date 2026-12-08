@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2026
 
+- **[2026-12-08](briefings/2026-12-08.md)**
+  - **⚡ [Claude Code 2.1.339](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md): auto mode's built-in safety check is ending and its out-of-workspace read question is gone; [#115004](https://github.com/anthropics/claude-code/issues/115004) reports a cross-repo edit (unconfirmed); no new Codex stable (0.174.0)** (§1, §3, §8, §9)
+  - **⚡ [archify](https://github.com/tt-a1i/archify) (105.8k★): skill for interactive architecture and PR-walkthrough diagrams; plus kev decision models, i-have-adhd, OpenCLI and Decepticon** (§1, §4, §5)
+  - **[California probes banks](https://cryptobriefing.com/california-probes-banks-ai-agent-liability) shifting AI-agent losses onto customers; plus swyx on AI Systems Engineering and "vibecoding in the field"** (§1, §6a, §7)
+
 - **[2026-12-07](briefings/2026-12-07.md)**
   - **⚡ [quantum-safe](https://github.com/DrCintas/quantum-safe): Claude Code skill that inventories and migrates RSA/EC crypto to hybrid ML-KEM/ML-DSA with compatibility checks; run it inventory-only on a Spring service** (§1, §5, §8, §9)
   - **NSA reportedly [asks OpenAI and Anthropic to pause crypto research](https://gizmodo.com/nsa-asks-ai-labs-to-please-stop-trying-to-break-cryptography-2000848817) (unconfirmed); no new Claude Code (2.1.337) or Codex stable (0.174.0)** (§1, §3, §7)
