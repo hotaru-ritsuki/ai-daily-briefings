@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2026
 
+- **[2026-12-09](briefings/2026-12-09.md)**
+  - **⚡ [Claude Code 2.1.340](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md): accept-edits asks before every `mv` (headless runs need `Bash(mv *)`), auto mode can block flagged Playwright MCP clicks, MCP hang fixes; [Codex 0.175.0](https://github.com/openai/codex/releases): plugins can declare hooks, `codex cloud`/`apply` removed** (§1, §3)
+  - **[Copilot Fusion](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/) GA: per-turn cascade/critique routing, claims #1 at a third of Claude Code's cost (vendor-run); plus OpenRouter's State of AI 2026** (§1, §6a, §9)
+  - **[Anthropic bans cryptanalysis research via Claude](https://claude.com/changelog/cyber-safeguards-cryptanalysis) (crypto fixes still allowed); plus gitkb/meta multi-repo workspaces, magnitude and PNC's Dec 19 agent terms** (§1, §4, §5, §7, §8)
+
 - **[2026-12-08](briefings/2026-12-08.md)**
   - **⚡ [Claude Code 2.1.339](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md): auto mode's built-in safety check is ending and its out-of-workspace read question is gone; [#115004](https://github.com/anthropics/claude-code/issues/115004) reports a cross-repo edit (unconfirmed); no new Codex stable (0.174.0)** (§1, §3, §8, §9)
   - **⚡ [archify](https://github.com/tt-a1i/archify) (105.8k★): skill for interactive architecture and PR-walkthrough diagrams; plus kev decision models, i-have-adhd, OpenCLI and Decepticon** (§1, §4, §5)
