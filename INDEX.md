@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2026
 
+- **[2026-12-10](briefings/2026-12-10.md)**
+  - **⚡ [Claude Code 2.1.341](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md): sandboxed commands lose SSH/cloud credentials by default, `claude -p` stops on another account's session, scheduled-task duplication fixed; no new Codex stable (0.175.0)** (§1, §3)
+  - **⚡ [Async tools GA on the Messages API](https://claude.com/changelog/async-tools-keep-claude-working): `status: "running"` + `wait_20261101`, so long Playwright/PDF jobs don't block the agent; plus Managed Agents tool permission policies** (§1, §2, §5, §6a, §8, §9)
+  - **[Vercel State of Production AI](https://vercel.com/blog/the-state-of-production-ai-in-2026): open weights 62% of tokens, Anthropic spend share 69%→40%; plus AISI's Kimi K3.1 Pro ≈ Mythos 5 cyber eval, shmem and agent-beacon hook-based memory** (§1, §2, §4, §5, §6)
+
 - **[2026-12-09](briefings/2026-12-09.md)**
   - **⚡ [Claude Code 2.1.340](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md): accept-edits asks before every `mv` (headless runs need `Bash(mv *)`), auto mode can block flagged Playwright MCP clicks, MCP hang fixes; [Codex 0.175.0](https://github.com/openai/codex/releases): plugins can declare hooks, `codex cloud`/`apply` removed** (§1, §3)
   - **[Copilot Fusion](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/) GA: per-turn cascade/critique routing, claims #1 at a third of Claude Code's cost (vendor-run); plus OpenRouter's State of AI 2026** (§1, §6a, §9)
