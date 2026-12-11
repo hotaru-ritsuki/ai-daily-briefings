@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2026
 
+- **[2026-12-11](briefings/2026-12-11.md)**
+  - **⚡ [Claude Code 2.1.345](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md): auto mode ignores skill/agent hook approvals and stops auto-approving sandboxed Bash, `/workflows` resume, hooks get model + context size, Node 18/20 stale-install fix; [Codex 0.177.0](https://github.com/openai/codex/releases): ChatGPT plugins, steering-during-compaction fix** (§1, §3)
+  - **⚡ [GitLab 19.2+ hides agent instructions on every issue page](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/) pointing at an unpinned glab doc; plus guard-model evals, mekiki package checks** (§1, §4, §6a)
+  - **Programmatic tool calling spreads: [Copilot `run_program`](https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/) and [MiniMax Code](https://github.com/MiniMax-AI/minimax-code) (same model, ~3x token spread across harnesses); plus Anthropic's risk-rating update and atlas** (§1, §2, §5, §6, §8, §9)
+
 - **[2026-12-10](briefings/2026-12-10.md)**
   - **⚡ [Claude Code 2.1.341](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md): sandboxed commands lose SSH/cloud credentials by default, `claude -p` stops on another account's session, scheduled-task duplication fixed; no new Codex stable (0.175.0)** (§1, §3)
   - **⚡ [Async tools GA on the Messages API](https://claude.com/changelog/async-tools-keep-claude-working): `status: "running"` + `wait_20261101`, so long Playwright/PDF jobs don't block the agent; plus Managed Agents tool permission policies** (§1, §2, §5, §6a, §8, §9)
