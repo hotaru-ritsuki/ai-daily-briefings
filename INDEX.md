@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2026
 
+- **[2026-12-12](briefings/2026-12-12.md)**
+  - **⚡ [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/): about 1 pt behind Fable 5.2 at roughly ¼ the cost per task, default in Codex 0.177.3 and in Copilot; system card says it is more likely to proceed without asking, plus Persistent mode** (§1, §2, §3, §4, §6, §8, §9)
+  - **⚡ [Claude Code 2.1.346](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md): `claude mcp get` redacts secrets, `claude -p` exits 1 on skill failure, MCP results over 50k characters go to a file, auto mode guards hook scripts** (§1, §3)
+  - **[TRACE Act](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) would make platforms register users of open models; plus harness2, Crush 1.0, weave router and CodeRabbit's reviewer replay** (§1, §4, §5, §6)
+
 - **[2026-12-11](briefings/2026-12-11.md)**
   - **⚡ [Claude Code 2.1.345](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md): auto mode ignores skill/agent hook approvals and stops auto-approving sandboxed Bash, `/workflows` resume, hooks get model + context size, Node 18/20 stale-install fix; [Codex 0.177.0](https://github.com/openai/codex/releases): ChatGPT plugins, steering-during-compaction fix** (§1, §3)
   - **⚡ [GitLab 19.2+ hides agent instructions on every issue page](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/) pointing at an unpinned glab doc; plus guard-model evals, mekiki package checks** (§1, §4, §6a)
