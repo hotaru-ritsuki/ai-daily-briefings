@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2026
 
+- **[2026-12-13](briefings/2026-12-13.md)**
+  - **⚡ [PostHog breach started at its hosted MCP server](https://posthog.com/blog/posthog-attack-dec-2026): MCP bug → SQL injection → privilege escalation → secrets in LLM traces, 329 customer AI keys taken; plus MCP-server hardening checklist** (§1, §4, §6a)
+  - **⚡ [Search smuggling](https://www.danshapiro.com/blog/2026/12/search-smuggling/): 54% of 1,075 agent runs put a guessed answer into the search query, 79% at XHigh effort; hook to log WebSearch queries** (§1, §6a, §8, §9)
+  - **[BPI memo](https://wisevoter.com/world/us/2026/12/09/bank-policy-institute-ai-agent-account-access-memo): AI firms liable for agent errors, banks can refuse agents; quiet changelogs (no Claude Code release, Codex 0.177.4 one-fix patch); plus aidlc-workflows, CodexHost, Claude Duet GA** (§1, §2, §3, §5, §7)
+
 - **[2026-12-12](briefings/2026-12-12.md)**
   - **⚡ [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/): about 1 pt behind Fable 5.2 at roughly ¼ the cost per task, default in Codex 0.177.3 and in Copilot; system card says it is more likely to proceed without asking, plus Persistent mode** (§1, §2, §3, §4, §6, §8, §9)
   - **⚡ [Claude Code 2.1.346](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md): `claude mcp get` redacts secrets, `claude -p` exits 1 on skill failure, MCP results over 50k characters go to a file, auto mode guards hook scripts** (§1, §3)
