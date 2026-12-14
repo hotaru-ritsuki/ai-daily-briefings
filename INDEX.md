@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2026
 
+- **[2026-12-14](briefings/2026-12-14.md)**
+  - **⚡ [Standalone Claude Design closes today](https://claude.com/changelog/claude-design-has-moved-into-claude): export projects; chats and comments don't migrate** (§1, §8)
+  - **[Armin Ronacher: "A Language For Nobody"](https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/): agents rebuild toolchains against reference implementations, so differential testing is the migration playbook** (§1, §6a, §9)
+  - **[Claude in VS Code reads the terminal and open tabs](https://claude.com/changelog/vs-code-reads-terminal-and-tabs); no new Claude Code or Codex release; plus Copilot decision models, shot-scraper video, itsaplan and the CSA agent-access note** (§1, §2, §3, §4, §5, §7, §8)
+
 - **[2026-12-13](briefings/2026-12-13.md)**
   - **⚡ [PostHog breach started at its hosted MCP server](https://posthog.com/blog/posthog-attack-dec-2026): MCP bug → SQL injection → privilege escalation → secrets in LLM traces, 329 customer AI keys taken; plus MCP-server hardening checklist** (§1, §4, §6a)
   - **⚡ [Search smuggling](https://www.danshapiro.com/blog/2026/12/search-smuggling/): 54% of 1,075 agent runs put a guessed answer into the search query, 79% at XHigh effort; hook to log WebSearch queries** (§1, §6a, §8, §9)
