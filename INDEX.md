@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2026
 
+- **[2026-12-15](briefings/2026-12-15.md)**
+  - **⚡ [Claude Code 2.1.347](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md): `/eval-builder` A/B-tests `/code-review` on past PRs, auto-mode allow prompt (`ctrl+x y`), `rm` guard; ⚠️ `$N` args now one digit; no new Codex stable** (§1, §3, §8)
+  - **⚡ [Superpowers benchmark](https://randalolson.com/2026/12/12/superpowers-plugin-coding-agent/): process skills cut the strongest Codex model from 65.5% to 54.8% at ~3x cost; [Chavda](https://ajaychavda.com/blog/turn-off-superpowers-frontier-models): 3,787 broken skill rules, gate by exit code** (§1, §4, §6a, §9)
+  - **[DeepSeek-V4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/) swaps the model behind `deepseek-flash` (benchmarked in Claude Code); plus Plugins API GA, Auto model router, OpenAI Skydive, Shannon and icm-architect** (§1, §2, §5)
+
 - **[2026-12-14](briefings/2026-12-14.md)**
   - **⚡ [Standalone Claude Design closes today](https://claude.com/changelog/claude-design-has-moved-into-claude): export projects; chats and comments don't migrate** (§1, §8)
   - **[Armin Ronacher: "A Language For Nobody"](https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/): agents rebuild toolchains against reference implementations, so differential testing is the migration playbook** (§1, §6a, §9)
