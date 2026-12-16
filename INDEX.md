@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2026
 
+- **[2026-12-16](briefings/2026-12-16.md)**
+  - **⚡ [MCP events beta in Claude Code](https://claude.com/changelog/mcp-event-subscriptions-in-claude-code): Claude reacts to server events like `build.finished`; [2.1.348](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md) fixes 2.1.347 MCP/gateway regressions, `/code-review` hides nits by default, `MEMORY.md` no longer binding; [Codex 0.178.0](https://github.com/openai/codex/releases): Astra default, richer `exec --json`** (§1, §3, §4, §8)
+  - **⚡ [Go's LLM-era contribution policy](https://go.dev/blog/llm-era): explain every line, no AI co-authors, label unreviewed drafts, `AGENTS.md` planned** (§1, §6a, §9)
+  - **[Copilot code review prices](https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/): Max ~$10, Balanced $1.50, Lite $0.25, Adaptive default Jan 14; plus Gemini Decision 2, Harbor evals, Noodles and tabretake** (§1, §2, §5, §6a)
+
 - **[2026-12-15](briefings/2026-12-15.md)**
   - **⚡ [Claude Code 2.1.347](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md): `/eval-builder` A/B-tests `/code-review` on past PRs, auto-mode allow prompt (`ctrl+x y`), `rm` guard; ⚠️ `$N` args now one digit; no new Codex stable** (§1, §3, §8)
   - **⚡ [Superpowers benchmark](https://randalolson.com/2026/12/12/superpowers-plugin-coding-agent/): process skills cut the strongest Codex model from 65.5% to 54.8% at ~3x cost; [Chavda](https://ajaychavda.com/blog/turn-off-superpowers-frontier-models): 3,787 broken skill rules, gate by exit code** (§1, §4, §6a, §9)
