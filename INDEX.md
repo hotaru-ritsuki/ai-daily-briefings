@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2026
 
+- **[2026-12-17](briefings/2026-12-17.md)**
+  - **⚡ [Claude Code 2.1.349](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md): sandbox network requests fail first and ask after the turn, `git status/diff/log` ask first, 64 concurrent subagents, MCP sign-in prompt; no new Codex stable** (§1, §3)
+  - **⚡ [AI Hulud](https://www.air.security/blog-posts/ai-hulud): worm plants a `SessionStart` hook in `.claude/settings.json` across 400+ repos; audit commands and skill-validator lint** (§1, §4, §8, §9)
+  - **[Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/) + Anthropic's [scaling-agents data](https://www.anthropic.com/institute/scaling-agents); plus Gemini Titanium, Rust SDK beta, MCP tunnels GA, Nubank MCP** (§1, §2, §6a, §7)
+
 - **[2026-12-16](briefings/2026-12-16.md)**
   - **⚡ [MCP events beta in Claude Code](https://claude.com/changelog/mcp-event-subscriptions-in-claude-code): Claude reacts to server events like `build.finished`; [2.1.348](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md) fixes 2.1.347 MCP/gateway regressions, `/code-review` hides nits by default, `MEMORY.md` no longer binding; [Codex 0.178.0](https://github.com/openai/codex/releases): Astra default, richer `exec --json`** (§1, §3, §4, §8)
   - **⚡ [Go's LLM-era contribution policy](https://go.dev/blog/llm-era): explain every line, no AI co-authors, label unreviewed drafts, `AGENTS.md` planned** (§1, §6a, §9)
