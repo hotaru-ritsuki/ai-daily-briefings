@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2026
 
+- **[2026-12-18](briefings/2026-12-18.md)**
+  - **⚡ [Claude Code 2.1.352](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md): per-parameter MCP permission rules, `/code-review --stack`, 2.1.349 git-prompt regression fixed; [Codex 0.179.0](https://github.com/openai/codex/releases): un-sandboxed retries need separate approval** (§1, §3, §8)
+  - **[Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/): open-weight MoE previews (7B/24B active) at $0.105–$0.60 per 1M tokens; benchmarks mostly internal** (§1, §2, §5)
+  - **[Agent PRs wait 5.3× longer for review](https://latent.space/p/top-5-ai-dev-trends-2026/) (LinearB via Latent Space) + "I don't want your Claude output"; plus Claude Conjectures' verifier pipeline, gemini-skills plugin, OpenCode 2.6, Canarics GCP postmortem** (§1, §4, §6a, §9)
+
 - **[2026-12-17](briefings/2026-12-17.md)**
   - **⚡ [Claude Code 2.1.349](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md): sandbox network requests fail first and ask after the turn, `git status/diff/log` ask first, 64 concurrent subagents, MCP sign-in prompt; no new Codex stable** (§1, §3)
   - **⚡ [AI Hulud](https://www.air.security/blog-posts/ai-hulud): worm plants a `SessionStart` hook in `.claude/settings.json` across 400+ repos; audit commands and skill-validator lint** (§1, §4, §8, §9)
