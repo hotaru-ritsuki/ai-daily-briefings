@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2026
 
+- **[2026-12-19](briefings/2026-12-19.md)**
+  - **⚡ [Claude Code 2.1.353](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md): skills from MCP servers GA (on by default for Team/Enterprise Jan 21), MCP-over-HTTP fixes, user settings override project hooks; [auto mode needs server-side checks from Feb 16](https://claude.com/changelog/auto-mode-changes-february-16), so bump CI/SDK; no new Codex stable** (§1, §3, §8)
+  - **[Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/): $1.50/$7.50, 1M context, aimed at parallel subagents, already in Copilot; benchmarks mostly Google's, and [Hamel's benchmark critique](https://hamel.dev/blog/posts/benchmarks/) applies** (§1, §2, §6a)
+  - **[Lydia Hallie's "Rethinking Claude Code best practices"](https://claude.dev/blog/rethinking-claude-code-best-practices/): Stop hook exits 2 on failure, `verify` skill, `REVIEW.md`, `/doctor prompt-audit`; plus the zotero-mcp hijack, the skill-library diagnostic paper, Rattle, Unity Ontology MCP** (§1, §4, §5, §6a, §9)
+
 - **[2026-12-18](briefings/2026-12-18.md)**
   - **⚡ [Claude Code 2.1.352](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md): per-parameter MCP permission rules, `/code-review --stack`, 2.1.349 git-prompt regression fixed; [Codex 0.179.0](https://github.com/openai/codex/releases): un-sandboxed retries need separate approval** (§1, §3, §8)
   - **[Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/): open-weight MoE previews (7B/24B active) at $0.105–$0.60 per 1M tokens; benchmarks mostly internal** (§1, §2, §5)
