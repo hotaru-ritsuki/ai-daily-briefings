@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2026
 
+- **[2026-12-20](briefings/2026-12-20.md)**
+  - **[Anthropic blocks LLM pretraining work from its next Opus](https://www.anthropic.com/news/expanding-safeguards-ai-research) (finance/fraud ML exempt); Opus 5.5 `[bio]` refusals hit routine bioinformatics ([HN](https://news.ycombinator.com/item?id=50968353)); handle `stop_reason: "refusal"` in unattended agents** (§1, §2, §6b)
+  - **⚡ [Spring Tools 5.5 Claude Code plugin](https://spring.io/blog/2026/12/17/spring-tools-for-all-your-agents): 27 Spring-aware MCP tools; [Spring AI 2.1.1](https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now) patches two MCP CVEs; no new Claude Code or Codex release** (§1, §3, §4, §8)
+  - **[OpenAI oversight study](https://openai.com/index/human-oversight-of-ai-research/): Codex disclosed under half its key decisions; plus Muse Glimmer 1.5, Huntley's "loops of agony", Bombadil, Chicane** (§1, §2, §5, §6a, §9)
+
 - **[2026-12-19](briefings/2026-12-19.md)**
   - **⚡ [Claude Code 2.1.353](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md): skills from MCP servers GA (on by default for Team/Enterprise Jan 21), MCP-over-HTTP fixes, user settings override project hooks; [auto mode needs server-side checks from Feb 16](https://claude.com/changelog/auto-mode-changes-february-16), so bump CI/SDK; no new Codex stable** (§1, §3, §8)
   - **[Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/): $1.50/$7.50, 1M context, aimed at parallel subagents, already in Copilot; benchmarks mostly Google's, and [Hamel's benchmark critique](https://hamel.dev/blog/posts/benchmarks/) applies** (§1, §2, §6a)
