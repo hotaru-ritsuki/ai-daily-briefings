@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2026
 
+- **[2026-12-21](briefings/2026-12-21.md)**
+  - **Backlash escalates: [LEXUGE/robotic](https://github.com/LEXUGE/robotic) "block Anthropic networks" hits [1,516 HN pts](https://news.ycombinator.com/item?id=50976255), plus the Claudn't parody; risk to `WebFetch` reach; no new Claude Code or Codex stable (0.180.0 alphas only)** (§1, §3, §4)
+  - **⚡ [GitHub Apps trust Actions OIDC](https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/): drop the App private key from AI CI workflows** (§1, §8)
+  - **[Angie Jones](https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones): 95% AI adoption didn't speed Block's shipping until agents worked tickets in Slack/CI; plus Atlassian "dark factories", WebMCP, harness2, jcode, Cloudroom, AG-UI Claude SDK adapter** (§1, §5, §6a, §9)
+
 - **[2026-12-20](briefings/2026-12-20.md)**
   - **[Anthropic blocks LLM pretraining work from its next Opus](https://www.anthropic.com/news/expanding-safeguards-ai-research) (finance/fraud ML exempt); Opus 5.5 `[bio]` refusals hit routine bioinformatics ([HN](https://news.ycombinator.com/item?id=50968353)); handle `stop_reason: "refusal"` in unattended agents** (§1, §2, §6b)
   - **⚡ [Spring Tools 5.5 Claude Code plugin](https://spring.io/blog/2026/12/17/spring-tools-for-all-your-agents): 27 Spring-aware MCP tools; [Spring AI 2.1.1](https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now) patches two MCP CVEs; no new Claude Code or Codex release** (§1, §3, §4, §8)
