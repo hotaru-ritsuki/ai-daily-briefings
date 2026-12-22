@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2026
 
+- **[2026-12-22](briefings/2026-12-22.md)**
+  - **⚡ [Opus 5.6 / Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) same price, now default in [Claude Code 2.1.354](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md): effort resets to medium, default Opus needs data retention, `sandbox.filesystem.ask`, `-p --json-schema`/worktree fixes; no new Codex stable** (§1, §2, §3, §8)
+  - **⚡ [LeaderboardCoup](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/): ~9,100 fake skills on skills.sh with install-time Windows infostealer, targeting `.claude/skills`** (§1, §4, §8)
+  - **Over-refusal backlash on 5.6 ([HN](https://news.ycombinator.com/item?id=50995718)) + [Addy Osmani's Opus 5.6 playbook](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/), [CodeRabbit](https://www.coderabbit.ai/blog/claude-opus-sonnet-5-6-code-review): recall up, precision down; plus GPT-Ada/Voyager, Archon, garak, OpenHack** (§1, §2, §5, §6a, §9)
+
 - **[2026-12-21](briefings/2026-12-21.md)**
   - **Backlash escalates: [LEXUGE/robotic](https://github.com/LEXUGE/robotic) "block Anthropic networks" hits [1,516 HN pts](https://news.ycombinator.com/item?id=50976255), plus the Claudn't parody; risk to `WebFetch` reach; no new Claude Code or Codex stable (0.180.0 alphas only)** (§1, §3, §4)
   - **⚡ [GitHub Apps trust Actions OIDC](https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/): drop the App private key from AI CI workflows** (§1, §8)
