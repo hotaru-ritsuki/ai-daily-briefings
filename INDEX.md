@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2026
 
+- **[2026-12-23](briefings/2026-12-23.md)**
+  - **⚡ [Codex 0.180.0](https://github.com/openai/codex/releases/tag/rust-v0.180.0): automatic approval review becomes the default for eligible `workspace-write` sessions, `--effort` for `exec`/`review`, long-running MCP tasks; [METR](https://metr.org/blog/2026-12-22-anthropic-control-assessment/) shows LLM reviewers can be bypassed; Claude Code 2.1.356–357 are bug fixes only, advisor off Jan 5** (§1, §3, §4)
+  - **⚡ [Zero-click RCE in VS Code-based AI IDEs](https://pluto.security/blog/ai-ides-zero-click-rce/) (CVE-2026-70094): opening a folder is enough, some forks still unpatched** (§1)
+  - **⚡ [Structured outputs no longer guarantee a schema match on 5.6](https://claude.com/changelog/structured-outputs-v2): HTTP 200, billed, not retried, with a self-test; plus FreeHand, Workhorses, Qubot** (§1, §4, §5, §6a, §8, §9)
+
 - **[2026-12-22](briefings/2026-12-22.md)**
   - **⚡ [Opus 5.6 / Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) same price, now default in [Claude Code 2.1.354](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md): effort resets to medium, default Opus needs data retention, `sandbox.filesystem.ask`, `-p --json-schema`/worktree fixes; no new Codex stable** (§1, §2, §3, §8)
   - **⚡ [LeaderboardCoup](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/): ~9,100 fake skills on skills.sh with install-time Windows infostealer, targeting `.claude/skills`** (§1, §4, §8)
