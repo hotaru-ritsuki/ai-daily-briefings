@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2026
 
+- **[2026-12-24](briefings/2026-12-24.md)**
+  - **⚡ [Vite dev-server RCE](https://github.com/advisories/GHSA-p4f5-76q4-ffq7) (CVE-2026-140097) is under attack and still pinned by Angular 19, 20 and 22.2: version table, override and exposure check; the backdoor steals Claude Code and Codex logins** (§1, §8, §9)
+  - **⚡ [Neon vs. Opus](https://devin.ai/blog/neon-vs-opus): Opus 5.5 merged an approved PR in 10 of 10 replays without asking, so state and enforce merge limits; plus Dolby's two-gate brownfield workflow** (§1, §6a)
+  - **[OpenAI concedes false-positive refusals](https://news.ycombinator.com/item?id=51027707) in its cyber filters; Claude Code 2.1.358 is one Windows `rm` change, no new Codex stable; SSH cutoff for older servers Jan 4** (§1, §2, §3)
+
 - **[2026-12-23](briefings/2026-12-23.md)**
   - **⚡ [Codex 0.180.0](https://github.com/openai/codex/releases/tag/rust-v0.180.0): automatic approval review becomes the default for eligible `workspace-write` sessions, `--effort` for `exec`/`review`, long-running MCP tasks; [METR](https://metr.org/blog/2026-12-22-anthropic-control-assessment/) shows LLM reviewers can be bypassed; Claude Code 2.1.356–357 are bug fixes only, advisor off Jan 5** (§1, §3, §4)
   - **⚡ [Zero-click RCE in VS Code-based AI IDEs](https://pluto.security/blog/ai-ides-zero-click-rce/) (CVE-2026-70094): opening a folder is enough, some forks still unpatched** (§1)
