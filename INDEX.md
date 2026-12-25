@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2026
 
+- **[2026-12-25](briefings/2026-12-25.md)**
+  - **⚡ [Spring Kafka 4.2.1 / 4.1.4 / 4.0.10](https://spring.io/blog/2026/12/24/spring-kafka-4): retry-topic delays over 24 hours were [silently skipped](https://github.com/spring-projects/spring-kafka/issues/4943) (Boot 3.5.16 still affected), plus CVE-2026-59498; table by Boot version** (§1, §2)
+  - **⚡ [1 in 23 public MCP servers](https://spellwarden.ai/research/what-mcp-servers-tell-your-agent-2026-12) puts instructions to the model in tool descriptions: tested audit script and deny rule; plus GGUF chat-template backdoors** (§1, §4, §8, §9)
+  - **⚡ [Root backdoor in `anacron`](https://www.openwall.com/lists/oss-security/2026/12/24/12) (Ubuntu 26.10); no new Claude Code or Codex stable; Anthropic's [review evals built from reverts](https://claude.dev/blog/our-prs-doubled-every-45-days/), Fowler's "Tests as data"** (§1, §3, §6a)
+
 - **[2026-12-24](briefings/2026-12-24.md)**
   - **⚡ [Vite dev-server RCE](https://github.com/advisories/GHSA-p4f5-76q4-ffq7) (CVE-2026-140097) is under attack and still pinned by Angular 19, 20 and 22.2: version table, override and exposure check; the backdoor steals Claude Code and Codex logins** (§1, §8, §9)
   - **⚡ [Neon vs. Opus](https://devin.ai/blog/neon-vs-opus): Opus 5.5 merged an approved PR in 10 of 10 replays without asking, so state and enforce merge limits; plus Dolby's two-gate brownfield workflow** (§1, §6a)
