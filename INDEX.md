@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2026
 
+- **[2026-12-26](briefings/2026-12-26.md)**
+  - **⚡ [`Edit|Write` hooks don't run for Bash edits](https://code.claude.com/docs/en/hooks#posttooluse), and [Opus 5.6 edits mostly through Bash](https://ytimesy.com/blog/bash-only): `bashEditDiffEnabled` plus a wider matcher (untested)** (§1, §6a, §8, §9)
+  - **⚡ [Anthropic researcher: Opus 5.6 is "too paranoid about rules"](https://simonwillison.net/2026/Dec/26/sholto-douglas/); clear out the rules it saves in auto memory** (§1, §2, §4)
+  - **⚡ [Sonnet 5.6 ignored a `CLAUDE.md` rule 10 of 10 times](https://dev.to/joshinamsterdamai/claudemd-said-never-run-the-tests-we-asked-for-a-test-run-sonnet-55-refused-10-of-10-sonnet-4h92) that Sonnet 5.5 always obeyed; no new Claude Code or Codex stable; AI Unified Process plugins for Angular and Spring Boot** (§1, §3, §4, §5)
+
 - **[2026-12-25](briefings/2026-12-25.md)**
   - **⚡ [Spring Kafka 4.2.1 / 4.1.4 / 4.0.10](https://spring.io/blog/2026/12/24/spring-kafka-4): retry-topic delays over 24 hours were [silently skipped](https://github.com/spring-projects/spring-kafka/issues/4943) (Boot 3.5.16 still affected), plus CVE-2026-59498; table by Boot version** (§1, §2)
   - **⚡ [1 in 23 public MCP servers](https://spellwarden.ai/research/what-mcp-servers-tell-your-agent-2026-12) puts instructions to the model in tool descriptions: tested audit script and deny rule; plus GGUF chat-template backdoors** (§1, §4, §8, §9)
