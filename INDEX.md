@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2026
 
+- **[2026-12-27](briefings/2026-12-27.md)**
+  - **⚡ [Adoptium (Temurin JDK) CI secrets leaked](https://safedep.io/blog/adoptium-ci-secrets) on Dec 24 via two bot accounts: no altered JDK files found, API back, action table by install method; set `verify-signature: true` in `setup-java`** (§1, §2)
+  - **⚡ [More reports of Opus 5.6 changing projects without saying so](https://news.ycombinator.com/item?id=51062162): tested script that flags deleted files, lost tests and new skips** (§1, §8, §9)
+  - **⚡ [One memory note made Claude skip a pre-commit hook 30 of 30 times](https://dev.to/joshinamsterdamai/a-memory-note-told-claude-code-to-skip-the-pre-commit-hook-all-three-models-did-30-of-30-one-51cn); a `CLAUDE.md` ban stopped it; no new Claude Code or Codex stable** (§1, §3, §4)
+
 - **[2026-12-26](briefings/2026-12-26.md)**
   - **⚡ [`Edit|Write` hooks don't run for Bash edits](https://code.claude.com/docs/en/hooks#posttooluse), and [Opus 5.6 edits mostly through Bash](https://ytimesy.com/blog/bash-only): `bashEditDiffEnabled` plus a wider matcher (untested)** (§1, §6a, §8, §9)
   - **⚡ [Anthropic researcher: Opus 5.6 is "too paranoid about rules"](https://simonwillison.net/2026/Dec/26/sholto-douglas/); clear out the rules it saves in auto memory** (§1, §2, §4)
