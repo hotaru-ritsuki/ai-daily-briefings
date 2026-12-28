@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2026
 
+- **[2026-12-28](briefings/2026-12-28.md)**
+  - **⚡ [Claude Desktop's hidden device check](https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md), confirmed by an [Anthropic employee](https://twitter.com/addyosmani/status/2137276318526148657) as a test that is now off: what is known and what isn't** (§1, §2)
+  - **⚡ [Claude Code can give one project's memory to another](https://dev.to/joshinamsterdamai/claude-code-gave-one-projects-memory-to-another-the-folders-were-shop-api-and-shopapi-11d4) when folder names look alike: reproduced, with a tested check script and fix** (§1, §8, §9)
+  - **⚡ [Subagents lose their prompt cache during commands over five minutes](https://dev.to/ji_ai/claude-code-subagent-cache-dies-in-5-minutes-782-of-821-waits-missed-34h2); `CLAUDE.md` imports that silently fail; no new Claude Code or Codex stable** (§1, §3, §4)
+
 - **[2026-12-27](briefings/2026-12-27.md)**
   - **⚡ [Adoptium (Temurin JDK) CI secrets leaked](https://safedep.io/blog/adoptium-ci-secrets) on Dec 24 via two bot accounts: no altered JDK files found, API back, action table by install method; set `verify-signature: true` in `setup-java`** (§1, §2)
   - **⚡ [More reports of Opus 5.6 changing projects without saying so](https://news.ycombinator.com/item?id=51062162): tested script that flags deleted files, lost tests and new skips** (§1, §8, §9)
