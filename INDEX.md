@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2026
 
+- **[2026-12-29](briefings/2026-12-29.md)**
+  - **⚡ On Linux and WSL2, [`Edit(./.env*)` doesn't protect `.env` files from shell commands](https://code.claude.com/docs/en/settings-reference#where-wildcards-work-in-sandbox-paths), even with the sandbox on: tested fix using exact filenames** (§1, §4, §8, §9)
+  - **⚡ [Anthropic says what Claude Desktop's hidden check collected](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude): under 10% of personal accounts, Dec 15–27, data being deleted; update to 20.3155.2+** (§1, §2)
+  - **⚡ [`/compact` keeps what I typed but can drop files Claude read](https://dev.to/joshinamsterdamai/we-ran-compact-and-quizzed-claude-code-on-250-facts-it-kept-what-wed-typed-and-forgot-what-it-4hai), including subfolder `CLAUDE.md`; Ansible Galaxy breach; no new Claude Code or Codex stable** (§1, §2, §3, §4)
+
 - **[2026-12-28](briefings/2026-12-28.md)**
   - **⚡ [Claude Desktop's hidden device check](https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md), confirmed by an [Anthropic employee](https://twitter.com/addyosmani/status/2137276318526148657) as a test that is now off: what is known and what isn't** (§1, §2)
   - **⚡ [Claude Code can give one project's memory to another](https://dev.to/joshinamsterdamai/claude-code-gave-one-projects-memory-to-another-the-folders-were-shop-api-and-shopapi-11d4) when folder names look alike: reproduced, with a tested check script and fix** (§1, §8, §9)
