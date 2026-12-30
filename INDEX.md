@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2026
 
+- **[2026-12-30](briefings/2026-12-30.md)**
+  - **⚡ [`Read(./.env)` alone doesn't stop scripts or `grep -r`](https://dev.to/vladimir_beskorovainyi/i-turned-on-the-claude-code-sandbox-it-still-printed-my-env-1kna) from printing `.env`: tested on Linux, blocked only with the rule and sandbox together** (§1, §4, §9)
+  - **⚡ [glibc root bug](https://wakefield.co/research/glibc-local-privilege-escalation) (CVE-2026-136270) is still in the `postgres:14` image and old pinned tags; 15–18 are patched** (§1, §2)
+  - **⚡ [One Spring Boot test](https://github.com/danvega/agents-md-archunit) that fails when an endpoint is open by accident, tested on Boot 3.5 and 4.1; Gemini 4 code theft; no new Claude Code or Codex stable** (§1, §2, §3, §8)
+
 - **[2026-12-29](briefings/2026-12-29.md)**
   - **⚡ On Linux and WSL2, [`Edit(./.env*)` doesn't protect `.env` files from shell commands](https://code.claude.com/docs/en/settings-reference#where-wildcards-work-in-sandbox-paths), even with the sandbox on: tested fix using exact filenames** (§1, §4, §8, §9)
   - **⚡ [Anthropic says what Claude Desktop's hidden check collected](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude): under 10% of personal accounts, Dec 15–27, data being deleted; update to 20.3155.2+** (§1, §2)
