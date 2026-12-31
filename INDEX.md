@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2026
 
+- **[2026-12-31](briefings/2026-12-31.md)**
+  - **⚡ [NIST deprecates P-256 and Ed25519 now](https://csrc.nist.gov/projects/crypto-transitions) and disallows them for new use after 2027: four commands to find them in JWT signing, TLS and Kafka keystores** (§1, §2, §8, §9)
+  - **⚡ [Pressing Esc on a running command could make Claude do it twice](https://arxiv.org/abs/2612.46686): the wrong message is fixed in Claude Code 2.1.352** (§1, §4, §6a)
+  - **⚡ [`AGENTS.md` is ignored when a `CLAUDE.md` exists](https://dev.to/grokster558/claude-code-skips-agentsmd-when-there-is-a-claudemd-i-checked-733-projects-that-have-both-14kb): one import line fixes it; no new Claude Code or Codex stable** (§1, §3)
+
 - **[2026-12-30](briefings/2026-12-30.md)**
   - **⚡ [`Read(./.env)` alone doesn't stop scripts or `grep -r`](https://dev.to/vladimir_beskorovainyi/i-turned-on-the-claude-code-sandbox-it-still-printed-my-env-1kna) from printing `.env`: tested on Linux, blocked only with the rule and sandbox together** (§1, §4, §9)
   - **⚡ [glibc root bug](https://wakefield.co/research/glibc-local-privilege-escalation) (CVE-2026-136270) is still in the `postgres:14` image and old pinned tags; 15–18 are patched** (§1, §2)
