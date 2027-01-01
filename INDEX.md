@@ -2,6 +2,13 @@
 
 Reverse-chronological index of daily AI engineering briefings.
 
+## 2027
+
+- **[2027-01-01](briefings/2027-01-01.md)**
+  - **⚡ [ChatGPT Desktop uploaded local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass): OpenAI calls it a bug and has disabled it; the Codex CLI wasn't affected** (§1, §2)
+  - **⚡ [`git diff` leaves out new files](https://dev.to/ji_ai/git-diff-not-showing-new-files-239-of-544-claude-code-checks-2njj), so AI reviews miss them: 0 of 5 reviews caught a planted SQL injection, 5 of 5 with a small script** (§1, §8, §9)
+  - **[Anthropic sent chat titles to fraud vendor Sift](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider) from June 2024 to December 2026, on all plans; no new Claude Code or Codex stable** (§1, §2, §3)
+
 ## 2026
 
 - **[2026-12-31](briefings/2026-12-31.md)**
