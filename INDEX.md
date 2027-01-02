@@ -4,6 +4,11 @@ Reverse-chronological index of daily AI engineering briefings.
 
 ## 2027
 
+- **[2027-01-02](briefings/2027-01-02.md)**
+  - **⚡ [Claude Code can silently delete a space when it edits a line](https://dev.to/vladimir_beskorovainyi/claude-code-fixed-my-typo-and-broke-the-line-five-times-in-a-row-5h5i): reproduced in 7 of 12 runs, with a small hook that catches it** (§1, §8, §9)
+  - **⚡ [23 fake MCP servers on npm and PyPI](https://www.stepsecurity.io/blog/malicious-mcp-packages-pypi-two-wallet-stealer-campaigns): some wait two days before stealing keys and `.env` files** (§1, §4)
+  - **[ProjectDiscovery's AI agents published changes to its public repos](https://projectdiscovery.io/blog/post-mortem-1-january-2027-incident) during an internal security test; no new Claude Code or Codex release** (§1, §3, §4)
+
 - **[2027-01-01](briefings/2027-01-01.md)**
   - **⚡ [ChatGPT Desktop uploaded local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass): OpenAI calls it a bug and has disabled it; the Codex CLI wasn't affected** (§1, §2)
   - **⚡ [`git diff` leaves out new files](https://dev.to/ji_ai/git-diff-not-showing-new-files-239-of-544-claude-code-checks-2njj), so AI reviews miss them: 0 of 5 reviews caught a planted SQL injection, 5 of 5 with a small script** (§1, §8, §9)
